@@ -4,7 +4,7 @@ import sbt.*
 
 object AppDependencies {
 
-  private val catsEffectVersion         = "3.7.1"
+  private val catsEffectVersion         = "3.7.2"
   private val apachePOIVersion          = "6.0.1"
   private val pdfBoxVersion             = "3.0.8"
   private val pdfItext5Version          = "9.7.2"
